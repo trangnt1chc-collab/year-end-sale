@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Olive Young Sale VN</title>
+  <style>
+    :root{--ink:#101010;--muted:#707070;--line:#e9e9e9;--hot:#ff3b30;--lime:#d9f500;--paper:#fff;--soft:#f7f7f4}
+    *{box-sizing:border-box} body{margin:0;background:var(--soft);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    .wrap{max-width:1220px;margin:auto;padding:28px 24px 70px}.top{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:28px}.brand{font-weight:900;letter-spacing:-.06em;font-size:28px}.brand span{color:var(--hot)}.source{font-size:13px;color:var(--muted);text-decoration:none;border-bottom:1px solid #bbb;padding-bottom:3px}
+    .hero{background:#111;color:#fff;border-radius:28px;padding:42px 46px;display:grid;grid-template-columns:1.25fr .75fr;gap:24px;overflow:hidden;position:relative}.hero:after{content:"SALE";position:absolute;right:-30px;bottom:-62px;font-weight:1000;font-size:200px;line-height:1;color:#1d1d1d;letter-spacing:-.08em}.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.18em;color:var(--lime);font-weight:800}.hero h1{font-size:clamp(38px,6vw,76px);line-height:.95;letter-spacing:-.075em;max-width:700px;margin:18px 0 22px;position:relative;z-index:1}.hero p{color:#bdbdbd;max-width:560px;margin:0;line-height:1.65;position:relative;z-index:1}.hero-aside{display:flex;align-items:flex-end;justify-content:flex-end;position:relative;z-index:1}.rate{border:1px solid #454545;background:#1c1c1c;border-radius:20px;padding:20px 22px;min-width:210px}.rate strong{display:block;font-size:34px;letter-spacing:-.05em;color:var(--lime)}.rate small{color:#aaa}
+    .simple-hero{display:block;background:transparent;color:var(--ink);padding:8px 0 0;overflow:visible}.simple-hero:after{display:none}.simple-hero h1{font-size:clamp(28px,4vw,48px);color:var(--ink);margin:0 0 10px;letter-spacing:-.06em}.simple-hero p{color:var(--muted);margin:0;line-height:1.5}.toolbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin:26px 0 18px}.toolbar h2,.duty-section h2{margin:0;font-size:24px;letter-spacing:-.05em}.duty-section{margin-top:44px;padding-top:28px;border-top:1px solid var(--line)}.filters{display:none}.filter{border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 13px;color:#555;cursor:pointer}.filter.active{background:#111;color:#fff;border-color:#111}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.card{background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:transform .2s,box-shadow .2s}.card:hover{transform:translateY(-4px);box-shadow:0 14px 36px #00000012}.visual{aspect-ratio:1/1;background:linear-gradient(135deg,var(--c1),var(--c2));position:relative;padding:18px;display:flex;align-items:center;justify-content:center;overflow:hidden}.visual:before{content:"";position:absolute;width:190px;height:190px;border-radius:50%;background:#fff8;right:-50px;top:-45px}.visual:after{content:"";position:absolute;width:130px;height:130px;border-radius:50%;background:#fff5;left:-60px;bottom:-45px}.pack{z-index:1;width:45%;height:63%;border-radius:18px 18px 12px 12px;background:linear-gradient(90deg,#fafafa,#e5e5e5 45%,#fff);box-shadow:12px 14px 24px #0003;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;color:#343434;text-align:center;font-weight:800;font-size:11px;padding:10px;transform:rotate(-5deg)}.pack.alt{width:37%;height:52%;transform:rotate(8deg) translate(38px,12px);opacity:.95}.pack .mini{font-size:8px;letter-spacing:.12em}.badge{position:absolute;z-index:2;left:14px;top:14px;background:#111;color:#fff;border-radius:999px;padding:7px 9px;font-weight:800;font-size:11px}.save{position:absolute;z-index:2;right:14px;bottom:14px;background:var(--lime);color:#111;border-radius:12px;padding:8px 10px;font-weight:900;font-size:13px}.body{padding:16px}.cat{font-size:11px;color:var(--hot);font-weight:800;text-transform:uppercase;letter-spacing:.08em}.name{font-weight:750;line-height:1.3;margin:7px 0 15px;min-height:42px;letter-spacing:-.02em}.old{color:#aaa;text-decoration:line-through;font-size:13px}.price-row{display:flex;align-items:end;justify-content:space-between;gap:8px;margin-top:3px}.price{font-size:22px;font-weight:950;letter-spacing:-.06em}.won{font-size:11px;color:#888;white-space:nowrap}.footer{margin-top:34px;color:#777;font-size:12px;line-height:1.6;border-top:1px solid var(--line);padding-top:18px}.empty{grid-column:1/-1;padding:50px;text-align:center;color:#777;background:#fff;border-radius:18px}
+    @media(max-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero{grid-template-columns:1fr}.hero-aside{justify-content:flex-start}.hero:after{font-size:150px}}
+    @media(max-width:620px){.wrap{padding:18px 14px 45px}.top{align-items:flex-start}.source{font-size:11px}.hero{padding:30px 25px;border-radius:22px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.body{padding:12px}.name{font-size:14px;min-height:58px}.price{font-size:18px}.visual{padding:10px}.pack{font-size:9px}.pack.alt{transform:rotate(8deg) translate(22px,10px)}.toolbar{align-items:flex-start;flex-direction:column}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="top"><div class="brand">oliveyoung<span>.</span>vn</div><a class="source" href="https://www.oliveyoung.co.kr/store/main/getSaleList.do?t_page=%ED%99%88&t_click=GNB&t_gnb_type=%EC%84%B8%EC%9D%BC&t_swiping_type=N" target="_blank" rel="noreferrer">Xem nguồn Olive Young ↗</a></header>
+    <section class="hero simple-hero"><h1>Hot deal Olive Young sale 29/11–5/12</h1><p>Giá quy đổi chưa bao gồm cân.</p></section>
+    <section class="toolbar"><h2>Đang sale hôm nay</h2><div class="filters"><button class="filter active" data-filter="all">Tất cả</button><button class="filter" data-filter="skincare">Skincare</button><button class="filter" data-filter="makeup">Makeup</button><button class="filter" data-filter="body">Body</button></div></section>
+    <section class="grid" id="grid"></section>
+    <section class="duty-section"><h2>Sale Duty</h2><div class="grid" id="duty-grid"></div></section>
+    <footer class="footer">Dữ liệu giá gốc tham chiếu từ trang Sale Olive Young tại thời điểm tạo trang. Đây là trang tổng hợp độc lập, không phải website chính thức của Olive Young. Giá VNĐ là giá quy đổi ước tính và có thể khác giá bán thực tế.</footer>
+  </main>
+  <script>
+    const products=[
+      {brand:'d’Alba',name:'First Spray Serum Peptide 100ml · set giới hạn',krw:31900,old:59800,cat:'skincare',tag:'26 năm #1',c1:'#f2c84b',c2:'#f8efe0',label:'d’Alba'},
+      {brand:'Mediheal',name:'Essential Mask Pack 10+2 / 10+1 · 7 lựa chọn',krw:9800,old:20000,cat:'skincare',tag:'Best',c1:'#a7d8e8',c2:'#eaf6f7',label:'MEDIHEAL'},
+      {brand:'JUNG SAEM MOOL',name:'Essential Skin Nuder Cushion · awards set',krw:37600,old:48000,cat:'makeup',tag:'Best',c1:'#e2b4a8',c2:'#f7ebe7',label:'JUNG SAEM MOOL'},
+      {brand:'Dove',name:'Pomegranate Body Scrub 298g + 50g',krw:9990,old:17900,cat:'body',tag:'11/29 deal',c1:'#e98d9b',c2:'#f9dedc',label:'DOVE'},
+      {brand:'Wellage',name:'Real Hyaluronic Blue 100 Ampoule · double set',krw:30900,old:50000,cat:'skincare',tag:'Awards',c1:'#80b9e7',c2:'#e8f3ff',label:'WELLAGE'},
+      {brand:'AESTURA',name:'Atobarrier365 Cream 80ml · limited set',krw:24700,old:33000,cat:'skincare',tag:'#1 award',c1:'#c9a7e9',c2:'#f4eefd',label:'AESTURA'},
+      {brand:'Torriden',name:'Dive-In Low Molecular Hyaluronic Serum set',krw:34220,old:50000,cat:'skincare',tag:'New',c1:'#83d5d1',c2:'#e7fbf7',label:'TORRIDEN'},
+      {brand:'Medicube',name:'PDRN Pink Peptide Ampoule 50ml · awards set',krw:24200,old:50000,cat:'skincare',tag:'Big size',c1:'#f4a3b8',c2:'#fff0f4',label:'MEDICUBE'},
+      {brand:'Anua',name:'PDRN Hyaluronic Capsule 100 Serum · double set',krw:26900,old:57500,cat:'skincare',tag:'Awards',c1:'#d4a9c5',c2:'#faeef8',label:'ANUA'},
+      {brand:'Biodance',name:'Bio-Collagen Real Deep Mask 7+1 set',krw:27700,old:35000,cat:'skincare',tag:'3 years #1',c1:'#a9c7ed',c2:'#edf3ff',label:'BIODANCE'},
+      {brand:'beplain',name:'Mung Bean pH-balanced Cleansing Foam 160ml',krw:23950,old:26000,cat:'skincare',tag:'Cleanse #1',c1:'#b5d6a1',c2:'#eff8e8',label:'BEPLAIN'},
+      {brand:'La Roche-Posay',name:'Cicaplast Multi Repair Cream 100ml set',krw:36800,old:52000,cat:'skincare',tag:'Best',c1:'#b6c5d1',c2:'#f1f5f7',label:'LRP'},
+      {brand:'Alternative Stereo',name:'Lip Potion Caramel Glaze 8ml',krw:15200,old:19000,cat:'makeup',tag:'New color',c1:'#c58362',c2:'#f5e3d7',label:'ALT.'},
+      {brand:'About Tone',name:'Blur Powder Pact 9g · 1+1 set',krw:10900,old:14000,cat:'makeup',tag:'1+1',c1:'#e9aa78',c2:'#fff1e7',label:'ABOUT TONE'},
+      {brand:'Make P:rem',name:'Safe Me Cleansing Milk · refill set',krw:20400,old:34000,cat:'body',tag:'Olive Pick',c1:'#d5d3bd',c2:'#f7f5e7',label:'MAKE P:REM'},
+      {brand:'Fresian',name:'Egg-like Cream Blush · awards limited set',krw:18400,old:23000,cat:'makeup',tag:'Awards',c1:'#e68c92',c2:'#ffeded',label:'FRESIAN'}
+    ];
+    const vnd=won=>Math.ceil(won*21/10000)*10000;
+    const money=n=>new Intl.NumberFormat('vi-VN').format(n)+'đ';
+    function render(filter='all'){ const grid=document.getElementById('grid'); grid.innerHTML=''; }
+    document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));btn.classList.add('active');render(btn.dataset.filter)})); render();
+    const userProducts=[
+      {brand:'d’Alba',name:'Set 2 KCN d’Alba + quà',krw:32900,vnd:700000,img:'user-dalba.png',tag:'Awards'},
+      {brand:'Round Lab',name:'Set 2 KCN Round Lab',krw:23900,vnd:510000,img:'user-roundlab.png',tag:'Winner'},
+      {brand:'BEYOND',name:'Set kem tay Beyond Deep Moisture',krw:7000,vnd:150000,img:'user-beyond.png',tag:'Olive Pick'},
+      {brand:'HOLIKA HOLIKA',name:'Gel kẻ mắt Holika Holika',krw:4480,vnd:100000,img:'user-holika.png',tag:'MD’s Pick'},
+      {brand:'SO NATURAL',name:'Set xịt khóa nền FIXX + quà',krw:30900,vnd:650000,img:'user-fixx.png',tag:'Awards'},
+      {brand:'MEDIHEAL',name:'Set 2 serum Madecassoside + 10ml',krw:19900,vnd:420000,img:'user-madecassoside.png',tag:'Global Trend'},
+      {brand:'LANEIGE',name:'Son dưỡng Laneige tặng hũ nhỏ và gấu',krw:15000,vnd:320000,img:'user-laneige.png',tag:'Awards'},
+      {brand:'DR. ALTHEA',name:'Kem 345 siu mê cho da mụn · set 2 tuýp',krw:33600,vnd:710000,img:'user-dr-althea-345.png',tag:'MD’s Pick'},
+      {brand:'EUTHYMOL',name:'Kem đánh răng Euthymol + quà',krw:12700,vnd:270000,img:'user-euthymol.png',tag:'Awards'},
+      {brand:'BANILA CO',name:'Set Banila Co Clean It Zero + quà',krw:14200,vnd:300000,img:'user-banila-co.png',tag:'Awards'},
+      {brand:'BEAUTY OF JOSEON',name:'Set Beauty of Joseon bản da dầu · siêu mê',krw:24440,vnd:520000,img:'user-beauty-of-joseon-oily.png',tag:'Siu mê'},
+      {brand:'TORRIDEN',name:'Set Torriden · siêu mê',krw:32510,vnd:690000,img:'user-torriden.png',tag:'Siu mê'},
+      {brand:'FRESHIAN',name:'Má hồng Freshian · siêu mê',krw:18400,vnd:390000,img:'user-freshian-blush.png',tag:'Siu mê'},
+      {brand:'d’Alba',name:'Combo 2 chai xịt d’Alba',krw:31900,vnd:670000,img:'user-dalba-spray-combo.png',tag:'Siu mê'}
+    ];
+    function addUserProducts(){
+      const grid=document.getElementById('grid');
+      document.querySelectorAll('.user-card').forEach(el=>el.remove());
+      const html=userProducts.map(p=>`<article class="card user-card"><div class="visual" style="background:#f2f2f2"><img src="${p.img}" alt="${p.name}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0"><span class="badge">${p.tag}</span><span class="save">${k(p.vnd)}</span></div><div class="body"><div class="cat">${p.brand}</div><div class="name">${p.name}</div><div class="price-row"><div class="price">${money(p.vnd)}</div><div class="won">${p.krw.toLocaleString('ko-KR')}₩</div></div></div></article>`).join('');
+      grid.insertAdjacentHTML('afterbegin',html);
+    }
+    const k=n=>Math.round(n/1000)+'k';
+    addUserProducts();
+    document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>setTimeout(addUserProducts,0)));
+    const dutyProducts=[
+      {brand:'YSL',name:'Cushion YSL đen · sale 40%',vnd:1460000,img:'user-ysl-cushion-black.png',tag:'Sale 40%'},
+      {brand:'SULWHASOO',name:'Set 2 sữa rửa mặt Sulwhasoo',vnd:830000,img:'user-sulwhasoo-cleanser-set.png',tag:'Sale Duty'},
+      {brand:'CHARLOTTE TILBURY',name:'Charlotte Tilbury · sale 40%',vnd:910000,img:'user-charlotte-tilbury.png',tag:'Sale 40%'},
+      {brand:'NARS',name:'NARS · sale 37%',vnd:790000,img:'user-nars.png',tag:'Sale 37%'},
+      {brand:'CHARLOTTE TILBURY',name:'Set 2 xịt khóa mini 34ml · sale 35%',vnd:700000,img:'user-charlotte-mini-setting-spray.png',tag:'Sale 35%'},
+      {brand:'HOURGLASS',name:'Má Hourglass · sale 37%',vnd:990000,img:'user-hourglass-blush.png',tag:'Sale 37%'},
+      {brand:'YSL',name:'YSL Candy Glow 7B',vnd:899000,img:'user-ysl-candy-glow-7b.png',tag:'Sale Duty'},
+      {brand:'EDP',name:'Fleur de Peau 75ml · sale 20%',vnd:4780000,img:'user-edp-fleur-de-peau.png',tag:'Sale 20%'},
+      {brand:'JO MALONE',name:'English Pear · sale 45%',vnd:2550000,img:'user-jomalone-english-pear.png',tag:'Sale 45%'}
+    ];
+    function addDutyProducts(){
+      const grid=document.getElementById('duty-grid');
+      const html=dutyProducts.map(p=>`<article class="card duty-card"><div class="visual" style="background:#f2f2f2"><img src="${p.img}" alt="${p.name}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0"><span class="badge">${p.tag}</span><span class="save">${k(p.vnd)}</span></div><div class="body"><div class="cat">${p.brand}</div><div class="name">${p.name}</div><div class="price-row"><div class="price">${money(p.vnd)}</div></div></div></article>`).join('');
+      grid.innerHTML=html;
+    }
+    addDutyProducts();
+  </script>
+</body>
+</html>
